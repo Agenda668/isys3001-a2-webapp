@@ -1,0 +1,9 @@
+├── index.html          
+├── styles/
+│   └── style.css       
+├── scripts/
+│   └── app.js          
+├── config/
+│   └── config.example.js 
+├── README.md           
+└── .gitignore          
